@@ -57,6 +57,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 88px;
+  overflow-x: hidden;
 }
 
 body {
@@ -622,6 +623,7 @@ img { max-width: 100%; display: block; }
   transition: transform .2s, border-color .2s;
 }
 .contact-card:hover { transform: translateY(-2px); }
+.contact-card > span { min-width: 0; }
 .contact-card--navy {
   background: var(--navy-500);
   color: #f5f2ea;
@@ -655,6 +657,8 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
   color: var(--navy-400);
   margin-top: 3px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .contact-card__icon {
   flex-shrink: 0;
@@ -822,6 +826,9 @@ img { max-width: 100%; display: block; }
   .grid3 { grid-template-columns: 1fr; }
   .hero__float { left: 0; }
   .container { padding-left: 22px; padding-right: 22px; }
+  .contact-card__addr { font-size: 18px; }
+  .contact-card { padding: 18px 20px; }
+  .form-card { padding: 28px 22px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
