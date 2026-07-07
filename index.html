@@ -293,6 +293,10 @@
           <form id="contactForm" novalidate>
             <h3 class="form__title">Écrivez-moi</h3>
 
+            <!-- Objet du mail reçu + anti-spam (honeypot) -->
+            <input type="hidden" name="_subject" value="Nouveau message — Invest With Coco">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
             <label for="f-nom">Nom</label>
             <input id="f-nom" name="nom" type="text" required placeholder="Votre nom" autocomplete="name">
 

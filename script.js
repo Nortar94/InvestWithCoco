@@ -98,7 +98,7 @@
        Resend, route API…). Si FORM_ENDPOINT est défini,
        le formulaire est posté en fetch().
      ----------------------------------------------------- */
-  var FORM_ENDPOINT = ''; // ex. 'https://formspree.io/f/xxxxxxx'
+  var FORM_ENDPOINT = 'https://formspree.io/f/xpqgeqwe';
 
   var form = document.getElementById('contactForm');
   var sent = document.getElementById('formSent');
