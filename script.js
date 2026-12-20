@@ -52,7 +52,7 @@
       });
     }, { rootMargin: '-48% 0px -48% 0px', threshold: 0 });
 
-    ['conseil', 'long-terme', 'defiscalisation', 'apropos', 'temoignages', 'contact'].forEach(function (id) {
+    ['conseil', 'epargne', 'retraite', 'apropos', 'contact'].forEach(function (id) {
       var s = document.getElementById(id);
       if (s) obs.observe(s);
     });
