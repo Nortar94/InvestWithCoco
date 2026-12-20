@@ -3,88 +3,313 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Invest With Coco — Site en maintenance</title>
-  <meta name="description" content="Le site Invest With Coco est en cours de mise à jour. De retour très bientôt.">
-  <meta name="robots" content="noindex">
+  <title>Invest With Coco — Épargne, retraite & assurance-vie</title>
+  <meta name="description" content="Invest With Coco — intermédiaire en assurance (IAS). Accompagnement personnalisé en assurance-vie, contrat de capitalisation et PER individuel. Paris, Rennes et à distance.">
 
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <meta name="theme-color" content="#0e2241">
 
+  <meta property="og:title" content="Invest With Coco — Épargne, retraite & assurance-vie">
+  <meta property="og:description" content="Un accompagnement personnalisé pour vos projets d'épargne, de retraite et de transmission.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://investwithcoco.fr">
+  <meta property="og:locale" content="fr_FR">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <style>
-    *{box-sizing:border-box}
-    html,body{margin:0;overflow-x:hidden}
-    body{
-      min-height:100vh;
-      display:flex;align-items:center;justify-content:center;
-      padding:32px;
-      font-family:'Mulish',system-ui,sans-serif;
-      color:#eef1f7;
-      background:radial-gradient(120% 90% at 80% -10%,#16335c 0%,#0e2241 38%,#0a1a31 100%);
-      -webkit-font-smoothing:antialiased;
-      text-align:center;
-    }
-    .wrap{max-width:560px}
-    .mark{
-      display:inline-flex;align-items:center;justify-content:center;
-      width:74px;height:74px;margin:0 auto;
-      border:1px solid rgba(226,192,116,0.55);border-radius:6px;
-      font-family:'Cormorant Garamond',serif;font-weight:600;font-size:38px;
-      color:#e2c074;letter-spacing:0.02em;
-    }
-    .brandname{
-      font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;
-      color:#f3f1ea;margin:18px 0 0;letter-spacing:0.01em;
-    }
-    .tag{
-      font-size:11px;font-weight:600;letter-spacing:0.26em;text-transform:uppercase;
-      color:#8ea0bb;margin-top:6px;
-    }
-    .pill{
-      display:inline-flex;align-items:center;gap:10px;
-      border:1px solid rgba(226,192,116,0.3);border-radius:999px;
-      padding:7px 16px;margin:38px 0 0;
-      font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#d9c79c;
-    }
-    .pill span{width:6px;height:6px;border-radius:50%;background:#e2c074}
-    h1{
-      font-family:'Cormorant Garamond',serif;font-weight:600;
-      font-size:clamp(34px,7vw,52px);line-height:1.06;letter-spacing:-0.01em;
-      color:#f6f3ec;margin:20px 0 0;
-    }
-    p.lead{font-size:17px;line-height:1.7;color:#bcc7d8;margin:18px 0 0}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
-    .btn{
-      text-decoration:none;border-radius:3px;font-weight:700;font-size:15px;
-      padding:14px 24px;transition:transform .2s,box-shadow .2s,border-color .2s;
-    }
-    .btn-gold{background:#d8b25a;color:#0b1a30;box-shadow:0 12px 30px rgba(216,178,90,0.3)}
-    .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(216,178,90,0.42)}
-    .btn-ghost{color:#eaeef6;border:1px solid rgba(255,255,255,0.18);font-weight:600}
-    .btn-ghost:hover{border-color:rgba(226,192,116,0.6);background:rgba(255,255,255,0.03)}
-    .foot{font-size:12.5px;color:#7e8ca6;margin:40px 0 0;letter-spacing:0.02em}
-  </style>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <div class="mark">IWC</div>
-    <div class="brandname">Invest With Coco</div>
 
-    <div class="pill"><span></span> Site en cours de mise à jour</div>
-    <h1>Bientôt de retour.</h1>
-    <p class="lead">Le site est momentanément en maintenance. En attendant, vous pouvez me contacter directement — je reste disponible pour échanger sur vos projets.</p>
+  <!-- ============ NAV (fixe) ============ -->
+  <header class="nav" id="nav">
+    <nav class="nav__inner" aria-label="Navigation principale">
+      <a href="#top" class="brand" aria-label="Invest With Coco — accueil">
+        <img class="brand__logo" src="./assets/logo.png" alt="Invest With Coco" onerror="this.remove(); var f=document.getElementById('brandFallback'); if(f) f.hidden=false;">
+        <span class="brand__lockup" id="brandFallback" hidden>
+          <span class="brand__mark">IWC</span>
+          <span class="brand__text">
+            <span class="brand__name">Invest With Coco</span>
+            <span class="brand__tag">Intermédiaire en assurance</span>
+          </span>
+        </span>
+      </a>
 
-    <div class="actions">
-      <a class="btn btn-gold" href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener">Prendre rendez-vous</a>
-      <a class="btn btn-ghost" href="mailto:corentingaillardadvisory@gmail.com">M'écrire un email</a>
+      <div class="nav__links" id="navLinks">
+        <a data-nav="conseil" href="#conseil">Accompagnement</a>
+        <a data-nav="epargne" href="#epargne">Épargne</a>
+        <a data-nav="retraite" href="#retraite">Retraite &amp; fiscalité</a>
+        <a data-nav="apropos" href="#apropos">À propos</a>
+        <a data-nav="contact" href="#contact">Contact</a>
+      </div>
+
+      <a href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener" class="btn btn--gold nav__cta">Prendre rendez-vous</a>
+
+      <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#conseil">Accompagnement</a>
+      <a href="#epargne">Épargne</a>
+      <a href="#retraite">Retraite &amp; fiscalité</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+      <a href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener" class="btn btn--gold mobile-menu__cta">Prendre rendez-vous</a>
     </div>
+  </header>
 
-    <p class="foot">© 2026 Invest With Coco · <a href="./mentions-legales.html" style="color:inherit">Mentions légales</a> · <a href="./confidentialite.html" style="color:inherit">Confidentialité</a></p>
-  </div>
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="top" class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__col">
+          <div class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span>Paris · Rennes · à distance</span>
+          </div>
+          <h1 class="hero__title">Votre épargne mérite<br>un accompagnement sur-mesure.</h1>
+          <p class="hero__lead">IWC vous accompagne dans vos projets d'épargne, de retraite et de transmission, avec des solutions d'assurance-vie, de capitalisation et d'épargne retraite. On part de vos objectifs, jamais d'un produit.</p>
+          <div class="hero__actions">
+            <a href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener" class="btn btn--gold btn--lg">Prendre rendez-vous</a>
+            <a href="#conseil" class="btn btn--ghost btn--lg">Découvrir l'approche</a>
+          </div>
+          <p class="hero__reassurance" data-toggle="showHeroBadge">Premier échange gratuit · Sans engagement · Réponse sous 48 h</p>
+        </div>
+
+        <div class="hero__media" data-toggle="showPhotos">
+          <div class="photo photo--hero" role="img" aria-label="Portrait de Corentin Gaillard">
+            <img class="photo__img" src="./assets/corentin.png" alt="Corentin Gaillard, Invest With Coco" onerror="this.remove()">
+            <span class="photo__label">[ photo — portrait ]</span>
+          </div>
+          <div class="hero__float">
+            <div class="hero__float-title">À l'écoute</div>
+            <div class="hero__float-text">Des recommandations adaptées à votre situation, à vos besoins et à vos exigences.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCOMPAGNEMENT PERSONNALISÉ ============ -->
+    <section id="conseil" class="section section--cream">
+      <div class="container">
+        <div class="section__head">
+          <div class="eyebrow eyebrow--dark">Un accompagnement personnalisé</div>
+          <h2 class="h2">Un accompagnement pensé pour vous,<br>pas pour tout le monde.</h2>
+          <p class="section__lead">Chaque situation est différente. Avant de parler de solutions, on prend le temps de comprendre votre situation, vos projets et vos besoins. Le reste en découle.</p>
+        </div>
+        <div class="grid3">
+          <article class="card card--num">
+            <div class="num">01</div>
+            <h3 class="card__title">À l'écoute</h3>
+            <p class="card__text">On commence par vos objectifs, votre horizon et votre situation. Vos contraintes et votre rapport au risque guident chaque recommandation.</p>
+          </article>
+          <article class="card card--num">
+            <div class="num">02</div>
+            <h3 class="card__title">Expliqué clairement</h3>
+            <p class="card__text">Des solutions présentées avec leurs avantages, leurs frais et leurs risques. Pas de jargon : des choix que vous comprenez et que vous validez.</p>
+          </article>
+          <article class="card card--num">
+            <div class="num">03</div>
+            <h3 class="card__title">De proximité</h3>
+            <p class="card__text">Un interlocuteur unique, joignable, qui suit votre dossier dans le temps. À Paris, à Rennes ou en visio, selon ce qui vous arrange.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÉPARGNE LONG TERME (clair) ============ -->
+    <section id="epargne" class="section section--cream-alt">
+      <div class="container split split--lt">
+        <div class="split__sticky">
+          <div class="eyebrow eyebrow--dark">Épargne long terme</div>
+          <h2 class="h2">Faire fructifier votre épargne dans la durée.</h2>
+          <p class="section__lead">Se constituer une épargne, c'est une affaire de temps et de méthode. On choisit ensemble une allocation cohérente avec votre horizon et votre profil, que l'on ajuste au fil de vos étapes de vie.</p>
+          <div class="callout">
+            <span>Les supports en <strong>unités de compte</strong> ne garantissent pas le capital investi : leur valeur peut évoluer à la hausse comme à la baisse.</span>
+          </div>
+        </div>
+        <div class="lt-list">
+          <article class="lt-item">
+            <div class="lt-item__badge">AV</div>
+            <div>
+              <h3 class="lt-item__title">Assurance-vie</h3>
+              <p class="lt-item__text">Une enveloppe souple pour épargner à votre rythme, répartir votre épargne entre fonds en euros et unités de compte, et préparer la transmission de votre capital.</p>
+            </div>
+          </article>
+          <article class="lt-item">
+            <div class="lt-item__badge">CAPI</div>
+            <div>
+              <h3 class="lt-item__title">Contrat de capitalisation</h3>
+              <p class="lt-item__text">Un fonctionnement proche de l'assurance-vie, adapté notamment à la gestion d'une épargne sur le long terme et à certaines stratégies de transmission de son vivant.</p>
+            </div>
+          </article>
+          <article class="lt-item">
+            <div class="lt-item__badge">UC</div>
+            <div>
+              <h3 class="lt-item__title">Immobilier en unités de compte</h3>
+              <p class="lt-item__text">Diversifier une partie de votre épargne vers l'immobilier (SCPI, SCI, OPCI) au sein de votre contrat d'assurance-vie ou de capitalisation, selon les supports proposés par l'assureur.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RETRAITE & FISCALITÉ (sombre) ============ -->
+    <section id="retraite" class="section section--navy-grad-a">
+      <div class="container">
+        <div class="section__head section__head--dark">
+          <div class="eyebrow eyebrow--gold">Retraite &amp; fiscalité</div>
+          <h2 class="h2 h2--light">Préparer sa retraite et sa transmission.</h2>
+          <p class="section__lead section__lead--light">Une logique différente de l'épargne long terme : ici, on regarde le <strong class="hl">cadre fiscal</strong> des contrats d'assurance pour préparer votre retraite et la transmission de votre capital, en fonction de votre situation.</p>
+        </div>
+        <div class="grid3">
+          <article class="card-dark">
+            <div class="card-dark__title">PER individuel</div>
+            <div class="card-dark__rule" aria-hidden="true"></div>
+            <p class="card-dark__text">Vos versements volontaires peuvent être déduits de votre revenu imposable, dans certaines limites. L'épargne est en principe disponible à la retraite, sauf cas de déblocage anticipé prévus par la loi.</p>
+          </article>
+          <article class="card-dark">
+            <div class="card-dark__title">Transmission</div>
+            <div class="card-dark__rule" aria-hidden="true"></div>
+            <p class="card-dark__text">L'assurance-vie permet de transmettre un capital aux bénéficiaires de votre choix, dans un cadre fiscal spécifique, selon les conditions et limites prévues par la loi.</p>
+          </article>
+          <article class="card-dark">
+            <div class="card-dark__title">Dans la durée</div>
+            <div class="card-dark__rule" aria-hidden="true"></div>
+            <p class="card-dark__text">La fiscalité des rachats sur un contrat d'assurance-vie dépend notamment de son ancienneté : au-delà de 8 ans, un abattement annuel s'applique sur les gains retirés.</p>
+          </article>
+        </div>
+        <p class="legal-note">Informations générales, données à titre indicatif selon la réglementation en vigueur, susceptible d'évoluer. Le traitement fiscal dépend de la situation personnelle de chacun. Chaque solution comporte des conditions, des frais et des risques que nous examinons ensemble avant toute souscription.</p>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="apropos" class="section section--cream">
+      <div class="container apropos-single">
+        <div>
+          <div class="eyebrow eyebrow--dark">À propos</div>
+          <h2 class="h2">Corentin, votre interlocuteur de confiance.</h2>
+          <p class="section__lead">J'ai créé IWC avec une conviction simple : un bon accompagnement commence par une vraie relation. Pas de discours commercial, pas de promesses irréalistes — de l'écoute, de la pédagogie et des décisions que vous prenez en confiance.</p>
+          <p class="section__lead section__lead--tight">Intermédiaire en assurance, j'accompagne particuliers et indépendants entre Paris et Rennes dans leurs projets d'épargne, de retraite et de transmission, en présentiel comme à distance.</p>
+          <div class="chips">
+            <span class="chip">Écoute</span>
+            <span class="chip">Transparence</span>
+            <span class="chip">Pédagogie</span>
+            <span class="chip">Suivi dans le temps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section--cream-alt">
+      <div class="container split split--contact">
+        <div>
+          <div class="eyebrow eyebrow--dark">Contact</div>
+          <h2 class="h2">Parlons de vos projets.</h2>
+          <p class="section__lead">Le premier échange est gratuit et sans engagement. Réservez un créneau ou écrivez-moi — je vous réponds personnellement.</p>
+          <div class="contact-methods">
+            <a href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener" class="contact-card contact-card--navy">
+              <span>
+                <span class="contact-card__title">Prendre rendez-vous</span>
+                <span class="contact-card__sub">Choisissez votre créneau en ligne</span>
+              </span>
+              <span class="contact-card__icon contact-card__icon--gold" aria-hidden="true">→</span>
+            </a>
+            <a href="mailto:corentingaillardadvisory@gmail.com" class="contact-card contact-card--white">
+              <span>
+                <span class="contact-card__over">Par email</span>
+                <span class="contact-card__addr">corentingaillardadvisory@gmail.com</span>
+              </span>
+              <span class="contact-card__icon contact-card__icon--cream" aria-hidden="true">✉</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-sent" id="formSent" hidden>
+            <span class="form-sent__check" aria-hidden="true">✓</span>
+            <h3 class="form-sent__title">Message envoyé</h3>
+            <p class="form-sent__text">Merci pour votre message. Je vous réponds personnellement sous 48 heures.</p>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <h3 class="form__title">Écrivez-moi</h3>
+
+            <!-- Objet du mail reçu + anti-spam (honeypot) -->
+            <input type="hidden" name="_subject" value="Nouveau message — Invest With Coco">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
+            <label for="f-nom">Nom</label>
+            <input id="f-nom" name="nom" type="text" required placeholder="Votre nom" autocomplete="name">
+
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" required placeholder="vous@email.com" autocomplete="email">
+
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="5" required placeholder="Parlez-moi de votre projet, vos objectifs, vos questions…"></textarea>
+
+            <button type="submit" class="btn btn--gold btn--block">Envoyer le message</button>
+            <p class="form__notice">Vos données servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni utilisées à d'autres fins. En savoir plus : <a href="./confidentialite.html">politique de confidentialité</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img class="footer__logo" src="./assets/logo.png" alt="Invest With Coco" onerror="this.remove(); var f=document.getElementById('footerBrandFallback'); if(f) f.hidden=false;">
+          <div class="footer__brand" id="footerBrandFallback" hidden>
+            <span class="brand__mark">IWC</span>
+            <span class="footer__name">Invest With Coco</span>
+          </div>
+          <p class="footer__desc">Intermédiaire en assurance — épargne, retraite et assurance-vie. Paris · Rennes · à distance.</p>
+          <p class="footer__site">investwithcoco.fr</p>
+        </div>
+        <div>
+          <div class="footer__heading">Navigation</div>
+          <div class="footer__links">
+            <a href="#conseil">Accompagnement</a>
+            <a href="#epargne">Épargne long terme</a>
+            <a href="#retraite">Retraite &amp; fiscalité</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__heading">Informations</div>
+          <div class="footer__links">
+            <a href="./mentions-legales.html">Mentions légales</a>
+            <a href="./mentions-legales.html#reclamations">Réclamations &amp; médiation</a>
+            <a href="./confidentialite.html">Confidentialité</a>
+            <a href="https://www.linkedin.com/in/corentin-gaillard-a925b8b6/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__rule" aria-hidden="true"></div>
+      <div class="footer__legal">
+        <p class="footer__orias">Invest With Coco — Corentin Gaillard, intermédiaire en assurance immatriculé à l'ORIAS sous le n° <span>25000141</span> (www.orias.fr) en qualité de <span>[CATÉGORIE ORIAS À COMPLÉTER]</span>. Activité soumise au contrôle de l'ACPR, 4 place de Budapest, CS 92459, 75436 Paris Cedex 09. Les supports en unités de compte présentent un risque de perte en capital. Les performances passées ne préjugent pas des performances futures.</p>
+        <p class="footer__copy">© 2026 IWC</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton flottant (désactivé par défaut) -->
+  <a href="https://calendly.com/corentingaillardadvisory/30min?month=2026-06" target="_blank" rel="noopener" class="floating-cta" id="floatingCta" hidden>Prendre rendez-vous</a>
+
+  <script src="./script.js"></script>
 </body>
 </html>
